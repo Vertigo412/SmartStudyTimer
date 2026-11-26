@@ -1,0 +1,300 @@
+/* ==========================================
+   1. GLOBAL DARK GLASSMORPHISM THEME
+   ========================================== */
+:root {
+    --bg-dark: #0a0a0c;
+    --card-bg: rgba(255, 255, 255, 0.03);
+    --card-border: rgba(255, 255, 255, 0.08);
+    --accent-red: #e63946;
+    --accent-red-hover: #ff4d5a;
+    --text-primary: #f8f9fa;
+    --text-secondary: rgba(248, 249, 250, 0.65);
+    --glass-blur: blur(20px);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    background-image:
+        radial-gradient(circle at 15% 15%, rgba(230, 57, 70, 0.08) 0%, transparent 40%),
+        radial-gradient(circle at 85% 85%, rgba(255, 255, 255, 0.03) 0%, transparent 40%);
+    background-attachment: fixed;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+
+}
+
+main {
+    flex: 1;
+}
+
+.u-sheet {
+    width: 100% !important;
+    max-width: 1200px !important;
+    margin: 0 auto !important;
+    padding: 0 24px !important;
+}
+
+/* ==========================================
+   2. HEADER & TOP-RIGHT NAVIGATION
+   ========================================== */
+header.u-header {
+    background: rgba(20, 20, 24, 0.75);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header .u-sheet {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+}
+
+.header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.header-left .u-logo-image-1 {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+}
+
+.header-left h1.u-text-1 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    color: var(--text-primary);
+}
+
+nav.header-right {
+    margin-left: auto !important;
+}
+
+.header-right .u-nav {
+    display: flex !important;
+    flex-direction: row !important;
+    gap: 8px !important;
+    list-style: none !important;
+    align-items: center !important;
+}
+
+.header-right .u-nav-item {
+    display: inline-block !important;
+}
+
+.header-right .u-nav-link {
+    text-decoration: none !important;
+    font-size: 0.85rem !important;
+    font-weight: 600 !important;
+    color: var(--text-secondary) !important;
+    padding: 8px 18px !important;
+    border-radius: 99px;
+    border: none !important;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.header-right .u-nav-link:hover {
+    color: var(--text-primary) !important;
+    background: rgba(255, 255, 255, 0.08);
+}
+
+/* ==========================================
+   3. HERO LAYOUT & GRID
+   ========================================== */
+.u-section-1 {
+    padding: 80px 0 65px;
+}
+
+.u-layout-row {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 48px;
+}
+
+.u-layout-cell-1 {
+    flex: 1;
+    min-width: 0;
+}
+
+.u-layout-cell-1 .u-text-1 {
+    font-size: 2.7rem;
+    font-weight: 800;
+    line-height: 1.2;
+    letter-spacing: -1.2px;
+    color: var(--text-primary);
+    max-width: 550px;
+}
+
+.u-layout-cell.u-image-1 img {
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.45),
+        0 0 25px rgba(230, 57, 70, 0.12);
+    display: block;
+    width: 100%;
+	max-height: 340px;
+    object-fit: cover;
+
+    transition: transform 0.35s ease, box-shadow 0.35s ease;
+
+}
+
+.u-layout-cell.u-image-1 img:hover {
+    transform: translateY(-5px);
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.5),
+        0 0 35px rgba(230, 57, 70, 0.2);
+}
+
+/* ==========================================
+   4. START NOW BUTTON & DESCRIPTION
+   ========================================== */
+.u-container-layout-2 {
+    margin-top: 32px;
+    text-align: center;
+}
+
+#register-button-body {
+    background: linear-gradient(135deg, var(--accent-red), #b82e38);
+    padding: 14px 36px;
+    border-radius: 99px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #ffffff !important;
+    font-size: 1rem;
+    font-weight: 700;
+    box-shadow: 0 8px 24px rgba(230, 57, 70, 0.35);
+    transition: all 0.25s ease;
+    cursor: pointer;
+}
+
+#register-button-body:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(230, 57, 70, 0.5);
+    background: linear-gradient(135deg, var(--accent-red-hover), #c9333e);
+}
+
+.u-text-3 {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: var(--text-secondary);
+    max-width: 800px;
+    margin: 48px auto 24px auto;
+    text-align: center;
+    font-weight: 400;
+}
+
+/* ==========================================
+   5. SIDE-BY-SIDE LOG IN & REGISTER BUTTONS
+   ========================================== */
+.auth-links {
+    display: flex;
+    gap: 16px;
+    justify-content: center;
+    margin-top: 24px;
+}
+
+.u-group-2, .u-group-3 {
+    background: linear-gradient(135deg, var(--accent-red), #b82e38);
+    border: 1px solid var(--accent-red);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    border-radius: 99px;
+    padding: 10px 28px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+	box-shadow: 0 5px 18px rgba(230, 57, 70, 0.15);
+}
+
+.u-group-2 a, .u-group-3 a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.88rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.u-group-2:hover, .u-group-3:hover {
+    background: linear-gradient(135deg, var(--accent-red-hover), #c9333e);
+    border-color: var(--accent-red-hover);
+    transform: translateY(-1px);
+	box-shadow: 0 8px 24px rgba(230, 57, 70, 0.3);
+}
+/* ==========================================
+   6. FOOTER
+   ========================================== */
+.u-footer {
+    padding: 24px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    background: rgba(20, 20, 24, 0.65);
+    text-align: center;
+    margin-top: auto;
+}
+
+.u-footer-text {
+    font-size: 0.85rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* ==========================================
+   7. RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 768px) {
+
+    .u-layout-row {
+        flex-direction: column !important;
+        gap: 32px;
+    }
+
+    .u-section-1 {
+        padding: 40px 0;
+    }
+
+    .u-layout-cell-1 .u-text-1 {
+        font-size: 2rem;
+        text-align: center;
+    }
+
+    .u-layout-cell.u-image-1 img {
+        max-height: 280px;
+        width: 100%;
+    }
+
+    header .u-sheet {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .header-right .u-nav {
+        gap: 2px !important;
+    }
+
+    .header-right .u-nav-link {
+        padding: 8px 10px !important;
+    }
+}

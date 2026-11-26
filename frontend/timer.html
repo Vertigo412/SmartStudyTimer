@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="keywords"
+          content="Smart Study Timer, study timer, Pomodoro, study sessions, productivity">
+    <meta name="description"
+          content="Smart Study Timer - a timer designed to help you focus during study sessions.">
+    <title>Smart Study Timer</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="css/Timer.css">
+</head>
+<body>
+
+<header class="u-clearfix u-header u-header" id="sec-3452">
+    <div class="u-clearfix u-sheet u-sheet-1">
+        <div class="header-left">
+            <a href="timer.html"
+               class="u-image u-logo u-image-1">
+                <img
+                    src="images/logo.png"
+                    class="u-logo-image u-logo-image-1"
+                    alt="Smart Study Timer Logo">
+            </a>
+            <h1 class="u-text u-text-default u-text-palette-2-dark-1 u-text-1">
+                Smart Study Timer
+            </h1>
+        </div>
+
+        <nav class="header-right u-menu u-menu-one-level u-offcanvas u-menu-1">
+            <div class="u-custom-menu u-nav-container">
+                <ul class="u-nav u-spacing-30 u-unstyled u-nav-1">
+                    <li class="u-nav-item">
+                        <a href="/frontend/timer.html" class="u-border-2 u-button-style u-nav-link" id="wellcome-button"> TIMER </a>
+                    </li>
+                    <li class="u-nav-item">
+                        <a href="/frontend/profile.html" class="u-border-2 u-button-style u-nav-link" id="profile-button"> PROFILE </a>
+                    </li>
+                    <li class="u-nav-item">
+                        <a href="/frontend/login.html" class="u-border-2 u-button-style u-nav-link" id="logout-button"> LOG OUT </a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+
+    <!-- Background selection -->
+
+    <div id="background-controls">
+        <label for="background-input" class="background-upload"> Set Background </label>
+        <input type="file" id="background-input" accept=".jpg, .jpeg, .png">
+    </div>
+
+    <!-- Timer -->
+    <div class="container" id="timer-container">
+        <h1>Study Timer</h1>
+        <div id="timer" class="timer">
+            00:00:00
+        </div>
+
+        <button id="toggleButton">
+            Start Study Session
+        </button>
+
+        <button id="endSessionButton">
+            End Study Session
+        </button>
+
+        <div id="status">
+            Ready to study
+        </div>
+
+        <!-- Audio selection -->
+        <div class="menu">
+            <label for="audio-select">
+                Choose your study audio:
+            </label>
+            <select id="audio-select">
+                <option value="ArwcHjmsw3A?si=zwnsTLODlJTgFpom">
+                    White Noise
+                </option>
+                <option value="WPni755-Krg?si=tjXDmH89nDg6d6x9">
+                    Alpha Waves
+                </option>
+                <option value="lTRiuFIWV54?si=yZBrtgHBOZJ29hgz">
+                    Lofi Hip Hop
+                </option>
+                <option value="uX6usZWiMAo?si=vnrkDkxQqfYOXzRL">
+                    Alpha Binaural Beat
+                </option>
+                <option value="4bZbC6RzydA?si=jbMSHPQbOSAdAscr">
+                    New Age Music
+                </option>
+                <option value="lkkGlVWvkLk?si=CJ5PREq1lx4PnGVJ">
+                    Gamma Binaural Beats
+                </option>
+            </select>
+        </div>
+
+        <!-- YouTube audio -->
+        <div class="video-container">
+            <iframe
+                id="youtube-audio"
+                src="https://www.youtube.com/embed/ArwcHjmsw3A?si=zwnsTLODlJTgFpom"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+            </iframe>
+        </div>
+    </div>
+</main>
+
+<footer class="u-footer" id="sec-5c8d">
+
+    <div class="u-footer-container">
+
+        <p class="u-footer-text">
+            Smart Study Timer<br>
+            Made by Branka and Jovana
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="js/timer.js"></script>
+
+</body>
+
+</html>

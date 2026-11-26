@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="utf-8">
+  <meta name="keywords" content="Smart Study Timer, Start Now, A smart timer for study is a cutting-edge tool designed to optimize your study sessions. It features customizable time blocks for focused work and breaks, based on popular methods like the Pomodoro Technique. This ensures balanced productivity and mental well-being.">
+  <meta name="description" content="">
+  <title>Profile</title>
+
+  <link rel="stylesheet" href="/frontend/css/index.css" media="screen">
+  <link rel="stylesheet" href="/frontend/css/Timer.css" media="screen">
+  <link rel="stylesheet" href="/frontend/css/profile.css" media="screen">
+
+  <script src="/frontend/js/profile.js" defer></script>
+</head>
+<body>
+
+<header class="u-clearfix u-header u-header" id="sec-3452">
+  <div class="u-clearfix u-sheet u-sheet-1">
+    <div class="header-left">
+      <a href="#" class="u-image u-logo u-image-1" data-image-width="1024" data-image-height="1024">
+        <img src="/frontend/images/logo.png" class="u-logo-image u-logo-image-1" alt="Company Logo">
+      </a>
+      <h1 class="u-text u-text-default u-text-palette-2-dark-1 u-text-1">Smart Study Timer</h1>
+    </div>
+    <nav class="header-right u-menu u-menu-one-level u-offcanvas u-menu-1">
+      <div class="u-custom-menu u-nav-container">
+        <ul class="u-nav u-spacing-30 u-unstyled u-nav-1">
+          <li class="u-nav-item">
+            <a href="/frontend/timer.html" class="u-border-2 u-button-style u-nav-link" id="wellcome-button"> TIMER </a>
+          </li>
+          <li class="u-nav-item">
+            <a href="/frontend/profile.html" class="u-border-2 u-button-style u-nav-link" id="profile-button"> PROFILE </a>
+          </li>
+          <li class="u-nav-item">
+            <a href="/frontend/login.html" class="u-border-2 u-button-style u-nav-link" id="logout-button"> LOG OUT </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <h2>User Information</h2>
+
+    <!-- Profile Section -->
+    <div class="profile-container">
+      <div class="profile-details">
+        <h3>User</h3>
+        <p><strong>First Name:</strong> <span id="firstName"></span></p>
+        <p><strong>Last Name:</strong> <span id="lastName"></span></p>
+        <p><strong>Email:</strong> <span id="email"></span></p>
+        <p><strong>Username:</strong> <span id="username"></span></p>
+      </div>
+    </div>
+
+    <!-- Studying for the day Section -->
+    <div class="profile-container">
+      <div class="profile-details-day">
+        <h3>Studying for the day</h3>
+        <p><strong>Current day:</strong> <span id="day"></span></p>
+        <p><strong>Time spent studying:</strong> <span id="timeSpent2"></span></p>
+        <p><strong>Number of study sessions:</strong> <span id="numOfSessions2"></span></p>
+      </div>
+    </div>
+
+    <!-- Studying for the week Section -->
+    <div class="profile-container">
+      <div class="profile-details-week">
+        <h3>Studying for the week</h3>
+        <p><strong>Current week:</strong> <span id="weekStart"></span> <span id="weekEnd"></span></p>
+        <p><strong>Time spent studying:</strong> <span id="timeSpent"></span></p>
+        <p><strong>Number of study sessions:</strong> <span id="numOfSessions"></span></p>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer class="u-footer" id="sec-5c8d">
+  <div class="u-footer-container">
+    <p class="u-footer-text">Smart Study Timer<br>Made by Branka</p>
+  </div>
+</footer>
+
+</body>
+</html>

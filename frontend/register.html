@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html style="font-size: 16px;" lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="utf-8">
+    <meta name="keywords" content="Smart Study Timer, Start Now, A smart timer for study is a cutting-edge tool designed to optimize your study sessions. It features customizable time blocks for focused work and breaks, based on popular methods like the Pomodoro Technique. This ensures balanced productivity and mental well-being.">
+    <meta name="description" content="Create a Smart Study Timer account and start managing your study sessions.">
+    <title>Register</title>
+    <link rel="stylesheet" href="css/index.css" media="screen">
+    <link rel="stylesheet" href="css/LoginAndRegisterForm.css" media="screen">
+    <script src="js/validation.js" type="text/javascript"></script>
+	<script src="js/loginAndRegister.js" type="text/javascript"></script>
+</head>
+
+<body data-home-page="index.html" data-home-page-title="Home" data-path-to-root="./" data-include-products="false" class="u-body u-xl-mode" data-lang="en">
+<header class="u-clearfix u-header u-header" id="sec-3452">
+    <div class="u-clearfix u-sheet u-sheet-1">
+        <div class="header-left">
+            <a href="index.html" class="u-image u-logo u-image-1" data-image-width="1024" data-image-height="1024">
+                <img src="images/logo.png" class="u-logo-image u-logo-image-1" alt="Smart Study Timer">
+            </a>
+            <h1 class="u-text u-text-default u-text-palette-2-dark-1 u-text-1">Smart Study Timer</h1>
+        </div>
+        <nav class="header-right u-menu u-menu-one-level u-offcanvas u-menu-1" aria-label="Main navigation">
+            <div class="u-custom-menu u-nav-container">
+                <ul class="u-nav u-spacing-30 u-unstyled u-nav-1">
+                    <li class="u-nav-item">
+                        <a href="index.html" class="u-border-2 u-button-style u-nav-link" id="index-button">HOME</a>
+                    </li>
+                    <li class="u-nav-item">
+                        <a href="login.html" class="u-border-2 u-button-style u-nav-link" id="login-button">LOG IN</a>
+                    </li>
+                    <li class="u-nav-item">
+                        <a href="register.html" class="u-border-2 u-button-style u-nav-link" id="register-button">REGISTER</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="form_2" >
+        <form method="POST" id="register-form">
+            <h4>Register</h4>
+            <br>
+
+            <!-- First Name -->
+            <label for="firstName">First Name:</label>
+            <input type="text" id="firstName" name="firstName" required>
+            <br>
+
+
+            <!-- Last Name -->
+            <label for="lastName">Last Name:</label>
+            <input type="text" id="lastName" name="lastName" required>
+            <br>
+
+
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
+            <br>
+
+
+            <!-- Email -->
+            <label for="email">Email:</label>
+			<input type="email" id="email" name="email" required>
+			<span id="emailError"></span>
+			<br>
+
+
+            <!-- Password -->
+            <label for="password">Password:</label>
+            <input type="password" id="password"  name="password" required>
+            <br>
+
+            <!-- Submit Button -->
+            <input type="submit" value="Submit" name="register_button">
+
+			<p class="message">
+            <a href="login.html" id="login-button2">
+				You already have a profile? Log in here.
+			</a>
+			</p>
+        </form>
+    </div>
+</main>
+
+<footer class="u-footer" id="sec-5c8d">
+    <div class="u-footer-container">
+        <p class="u-footer-text">Smart Study Timer<br>Made by Branka</p>
+    </div>
+</footer>
+</body>
+
+</html>

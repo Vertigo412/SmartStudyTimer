@@ -1,0 +1,33 @@
+# Java compiled files
+*.class
+
+# Maven build output
+**/target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Logs
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Local configuration
+application-local.properties
+application-local.yml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary debugging files
+**/timer-startup.txt
+*.bak
+
+# Local database credentials image
+/DataBase_credentials.jpg
