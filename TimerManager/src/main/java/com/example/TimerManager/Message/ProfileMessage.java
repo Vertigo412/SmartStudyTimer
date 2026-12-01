@@ -3,23 +3,28 @@ package com.example.TimerManager.Message;
 import com.fasterxml.jackson.annotation.JsonInclude;
 
 @JsonInclude(JsonInclude.Include.NON_NULL)
-public class ProfileMessage2 {
+public class ProfileMessage {
     private String message;
     private Boolean status;
     private String username;
     private long timeSpentStudying;
     private int numberOfStudySessions;
-    private String currentDay;
 
-    public ProfileMessage2() {}
+    private String weekStartDate;
+    private String weekEndDate;
 
-    public ProfileMessage2(String message, Boolean status, String username, long timeSpentStudying, int numberOfStudySessions , String currentDay ) {
+
+    public ProfileMessage() {}
+
+    // Constructor with all fields
+    public ProfileMessage(String message, Boolean status, String username, long timeSpentStudying, int numberOfStudySessions , String weekStartDate, String weekEndDate) {
         this.message = message;
         this.status = status;
         this.username = username;
         this.timeSpentStudying = timeSpentStudying;
         this.numberOfStudySessions = numberOfStudySessions;
-        this.currentDay = currentDay;
+        this.weekStartDate = weekStartDate;
+        this.weekEndDate = weekEndDate;
     }
 
     // Getters and setters for message, status, and user profile fields
@@ -63,11 +68,19 @@ public class ProfileMessage2 {
         this.numberOfStudySessions = numberOfStudySessions;
     }
 
-    public String getCurrentDay() {
-        return currentDay;
+    public String getWeekStartDate() {
+        return weekStartDate;
     }
 
-    public void setCurrentDay(String currentDay) {
-        this.currentDay = currentDay;
+    public void setWeekStartDate(String weekStartDate) {
+        this.weekStartDate = weekStartDate;
+    }
+
+    public String getWeekEndDate() {
+        return weekEndDate;
+    }
+
+    public void setWeekEndDate(String weekEndDate) {
+        this.weekEndDate = weekEndDate;
     }
 }
