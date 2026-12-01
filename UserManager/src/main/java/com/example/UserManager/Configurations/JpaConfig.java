@@ -23,10 +23,23 @@ public class JpaConfig {
     @Bean
     public DataSource dataSource() {
         DriverManagerDataSource dataSource = new DriverManagerDataSource();
-        dataSource.setDriverClassName("com.mysql.cj.jdbc.Driver"); // Update with your database driver
-        dataSource.setUrl("jdbc:mysql://localhost:3306/userDatabase");
-        dataSource.setUsername("root");
-        dataSource.setPassword("MySQLPassword123!");
+
+        dataSource.setDriverClassName("com.mysql.cj.jdbc.Driver");
+
+        String dbUrl = System.getenv("SMARTSTUDYTIMER_DB_URL");
+        String dbUsername = System.getenv("SMARTSTUDYTIMER_DB_USERNAME");
+        String dbPassword = System.getenv("SMARTSTUDYTIMER_DB_PASSWORD");
+
+        if (dbUrl == null || dbUsername == null || dbPassword == null) {
+            throw new IllegalStateException(
+                "Database environment variables are not configured."
+            );
+        }
+
+        dataSource.setUrl(dbUrl);
+        dataSource.setUsername(dbUsername);
+        dataSource.setPassword(dbPassword);
+
         return dataSource;
     }
 
