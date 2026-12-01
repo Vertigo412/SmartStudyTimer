@@ -98,7 +98,8 @@ The Maven Wrapper is included in the backend projects, so a separate Maven insta
 
 ## Configuration
 
-Before starting the backend services, create a MySQL database named userDatabase.
+Before starting the backend services, create a MySQL database named `userDatabase`.
+
 Both backend services use environment variables for database configuration.
 
 The following variables must be configured:
@@ -109,7 +110,7 @@ The following variables must be configured:
 | `SMARTSTUDYTIMER_DB_USERNAME` | MySQL username |
 | `SMARTSTUDYTIMER_DB_PASSWORD` | MySQL password |
 
-Example configuration in Windows PowerShell:
+Run the following commands in each PowerShell terminal before starting the corresponding backend service:
 
 ```powershell
 $env:SMARTSTUDYTIMER_DB_URL="jdbc:mysql://localhost:3306/userDatabase"

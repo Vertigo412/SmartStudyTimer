@@ -31,3 +31,14 @@ Thumbs.db
 
 # Local database credentials image
 /DataBase_credentials.jpg
+
+# Maven wrapper
+!.mvn/wrapper/maven-wrapper.jar
+
+# Local database files
+*.sql
+*.db
+*.sqlite
+
+# Temporary files
+*.tmp
